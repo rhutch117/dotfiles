@@ -2,7 +2,7 @@ return {
     {
         'tpope/vim-sleuth', -- Detect tabstop and shiftwidth automatically
     },
-    {                       -- Autoformat
+    { -- Autoformat
         'stevearc/conform.nvim',
         event = { 'BufWritePre' },
         cmd = { 'ConformInfo' },
@@ -52,8 +52,8 @@ return {
                     'ruff_fix',
                     'ruff_format',
                 },
+                c = { 'clang_format' },
                 cpp = { 'clang_format' },
-                hpp = { 'clang_format' },
                 yaml = { 'actionlint' },
                 sql = { 'sqlfluff', '--tab-width', '4' },
                 --
