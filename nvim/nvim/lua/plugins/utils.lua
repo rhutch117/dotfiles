@@ -71,6 +71,7 @@ return {
                 { '<leader>t', group = 'table', icon = '' },
                 { '<leader>l', group = 'lsp', icon = '' },
                 { '<leader><leader>b', group = 'dap/debug' },
+                { '<leader><leader>c', group = 'coverage' },
                 { '<leader><leader>d', group = 'diagnostics' },
                 { '<leader><leader>f', group = 'format' },
                 { '<leader><leader>g', group = 'git' },
