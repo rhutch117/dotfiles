@@ -2,8 +2,8 @@
 
 KCHOST=http://localhost:8080
 REALM=smpa
-CLIENT_ID=${CLIENT_ID:-orchestrator_service}
-CLIENT_SECRET=${CLIENT_SECRET:-orchestrator_service_client_secret}
+CLIENT_ID=${CLIENT_ID:-smpa-client}
+CLIENT_SECRET=${CLIENT_SECRET:-smpa_client_secret}
 
 TOKEN=$(curl -sS \
   -d "client_id=$CLIENT_ID" -d "client_secret=$CLIENT_SECRET" \
